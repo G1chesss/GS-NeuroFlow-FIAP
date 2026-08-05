@@ -9,6 +9,14 @@ Este repositório apresenta o **NeuroFlow**, a solução desenvolvida pelo grupo
 O NeuroFlow é uma ferramenta de inclusão que utiliza **Inteligência Artificial** para adaptar o ambiente de trabalho digital para pessoas neurodiversas.
 Atuando como um "middleware cognitivo", a solução intercepta comunicações (Slack, Teams, E-mail) e as reestrutura para reduzir a ansiedade e melhorar o foco, aplicando conceitos de **NLP (Processamento de Linguagem Natural)**.
 
+## 📌 Sobre o escopo deste projeto
+
+O Global Solution é um desafio de **concepção de solução**, não de implementação.
+A entrega avaliada foi a definição do problema, o desenho da arquitetura, a análise
+de viabilidade e o plano de implementação — defendidos em pitch para banca.
+
+Este repositório reúne a documentação e o pitch da solução vencedora.
+
 ## 🎥 Pitch do Projeto
 Confira nossa apresentação oficial e a demonstração da solução:
 
@@ -26,7 +34,7 @@ Confira nossa apresentação oficial e a demonstração da solução:
 | Guilherme Dias de Souza Matunaga | 568147 |
 | Melissa Teixeira Gomes | 566713 |
 
-## 🛠️ Tecnologias Envolvidas
+## 🛠️ Arquitetura proposta
 * **Linguagem:** Python
 * **IA/NLP:** Modelos de processamento de texto
 * **Metodologia:** Design Thinking & Agile
